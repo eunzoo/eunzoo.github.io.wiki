@@ -1,1 +1,1 @@
-* [How I learn and practice]
+* [[How I learn and practice]]
