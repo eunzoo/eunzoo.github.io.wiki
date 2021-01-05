@@ -1,1 +1,1 @@
-Welcome to the eunzoo.github.io wiki!
+* [How I learn and practice]
