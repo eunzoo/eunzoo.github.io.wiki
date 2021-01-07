@@ -15,10 +15,10 @@
 - **상대 표준 편차**: 상대 표준 편차(RSD: Relative standard deviation)는 표준 편차의 특별한 형태이다. 데이터 셋의 평균을 비교할 때 "보통의" 표준 편차는 값이 큰 지 작은 지에 대해서 얘기하고 양수의 백분율로 표시된다. 참고: [_What is the relative standard deviation?_](https://www.statisticshowto.com/relative-standard-deviation/)
 - **절대 편차**: 데이터 셋의 각각의 값과 데이터 셋의 평균 또는 중앙값 간의 거리를 의미한다. 참고: [_Averate Deviation(Average Absolute Deviation)_](https://www.statisticshowto.com/average-deviation/)
 
-### 참고도서 
-Gonick, L. (1993). [The Cartoon Guide to Statistics](https://amzn.to/3iIKTJ4). HarperPerennial.
-Kotz, S.; et al., eds. (2006), [Encyclopedia of Statistical Sciences](https://amzn.to/38y6UFw), Wiley.
-Everitt, B. S.; Skrondal, A. (2010), [The Cambridge Dictionary of Statistics](https://amzn.to/3gBOoPC), Cambridge University Press.
+### 참고서적
+- Gonick, L. (1993). [The Cartoon Guide to Statistics](https://amzn.to/3iIKTJ4). HarperPerennial.
+- Kotz, S.; et al., eds. (2006), [Encyclopedia of Statistical Sciences](https://amzn.to/38y6UFw), Wiley.
+- Everitt, B. S.; Skrondal, A. (2010), [The Cambridge Dictionary of Statistics](https://amzn.to/3gBOoPC), Cambridge University Press.
 
 ***
 원본 : [Absolute Standard Deviation: What is it?](https://www.statisticshowto.com/absolute-standard-deviation/)
