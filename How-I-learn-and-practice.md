@@ -1,3 +1,17 @@
 #### ["Statistics How To"](https://www.statisticshowto.com/) 사이트에서 제공하는 "Statistics Definitions" 내용을 알파벳 순서로 학습하는 연습장
 
 1. [[10% Condition]]
+1. [[Absolute Standard Deviation]]
+1. [[Adjusted Odds Ratio]]
+1. [[Adjusted R]]
+1. [[Admissible Decision Rule]]
+1. [[Alpha Level]]
+1. [[Alternate Hypothesis]]
+1. [[ANOVA]]
+1. [[Arithmetic Mean]]
+1. [[ARMA model]]
+1. [[Asch Paradigm.]]
+1. [[Assumption of Independence]]
+1. [[Assumption of Normality]]
+1. [[Asymptotic Normality]]
+1. [[Average Deviation]]
