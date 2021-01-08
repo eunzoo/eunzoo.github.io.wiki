@@ -18,4 +18,17 @@
 
 실생활에서, 변수와 결과간의 관계가 명확한 경우는 드문 일이다. 예를 들어, 고등학교 시험 성적과 성별간의 관계가 있는지 실험한다고 해보자. 비록 성별에 따른 효과가 있다고 할지라도, 다른 많은 요소들이 개입했을꺼라 여겨진다.
 
-남/여 성별 뿐만 아니라, 확실히 강력한 효과를 내는 요소로서 "가족의 격려" 또는 "가족의 수입" 을 통제하고 싶을 것이다. 각각의 변수들에 대해 수정 승산 비율을 낼 때, 가족의 격려나 수입과 같은 변수를 통제함으로써 원형의 **승산 비율을 수정**할 수 있다. _성별 기준에 대해 수정된 승산 비율_ 또는 _가족의 격려 변수가 수정된_ 승산 비율과 같이 리포팅할 수 있다.
+남/여 성별 뿐만 아니라, 확실히 강력한 효과를 내는 요소로서 "가족의 격려" 또는 "가족의 수입" 을 통제하고 싶을 것이다. 각각의 변수들에 대해 수정 승산 비율을 낼 때, 가족의 격려나 수입과 같은 변수를 통제함으로써 원형의 **승산 비율을 수정**할 수 있다. 이러한 것을 _성별 기준에 대해 수정된 승산 비율_ 또는 _가족의 격려 변수가 수정된_ 승산 비율이라고 작성할 지도 모른다.
+
+다중 변수를 조정하는 것은 복잡할 수 있다. 그래서 실험을 시작하기 전에 변수들을 조정하고 통제하는 것이 최선이다. 위 예제에서, 가정 환경이 비슷한 참가자를 모집해서 데이터 수집을 시작하기 전에 "보정" 이 이뤄지기를 원할지도 모른다. 이것은 임상실험에서 특히나 중요하기 때문에, 종종 비슷한 연령대나 건강 상태의 집단들이 선택되곤 한다.
+
+### 참고서적
+
+- Andresen, E. & Bouldin, E. (2010). [Public Health Foundations: Concepts and Practices](https://amzn.to/2O90wLN). John Wiley & Sons.
+- Kotz, S.; et al., eds. (2006), [Encyclopedia of Statistical Sciences](https://amzn.to/38y6UFw), Wiley.
+- Meyers, L. et al. (2013). [Performing Data Analysis Using IBM SPSS](https://amzn.to/2ZQjJXS). John Wiley & Sons.
+- Szumilas, M. Explaining Odds Ratios. J Can Acad Child Adolesc Psychiatry. 2010 Aug; 19(3): 227–229.
+
+***
+
+원본 : [Adjusted Odds Ratio](https://www.statisticshowto.com/adjusted-odds-ratio/)
