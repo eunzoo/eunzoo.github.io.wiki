@@ -28,4 +28,17 @@ R² 과 수정된 R² 둘 다 회귀 방정식 직선위에 얼마나 많은 데
 
 수정된 R² **값은 보통 양수**이지만, **음수**가 나올 수도 있다. R² 값이 0 인 경우에 발생할 수 있는데, R² 이 수정되면 값이 음수가 될 수 있다. 이것은 보통 모형이 데이터에 적합하지 않다는 것을 의미한다. 모형에 상수항을 포함하지 않는 것과 같은 다른 문제점들도 역시 음수 값을 발생시킬 수 있다.
 
+### 수정된 R² 으로 해결될 수 있는 R² 의 문제들
 
+1. R² 은 모형에 예측변수가 추가될 때마다 증가한다. R² 은 항상 증가만 하고 감소하지는 않기 때문에, 모형에 데이터를 더 많이 추가할수록 더 적합한 것처럼 보일 수 있다. 이것은 완전히 잘못된 해석일 수 있다.
+2. 유사하게, 모형이 너무 많은 데이터와 고차 다항식을 가지고 있다면, 데이터 과적합의 문제에 빠질 수 있다. 과적합을 하는 경우, 오인할 수 있을 정도의 높은 R² 값은 잘못된 예측값을 야기할 수 있다.
+
+### 참고서적
+
+- Dodge, Y. (2008). [The Concise Encyclopedia of Statistics](https://amzn.to/38EJ8YJ). Springer.
+- Everitt, B. S.; Skrondal, A. (2010), [The Cambridge Dictionary of Statistics](https://amzn.to/3gBOoPC), Cambridge University Press.
+- Gonick, L. (1993). [The Cartoon Guide to Statistics](https://amzn.to/3iIKTJ4). HarperPerennial.
+
+***
+
+원본 : [Adjusted R²/Adjusted R-Squared: What is it used for?](https://www.statisticshowto.com/adjusted-r2/)
