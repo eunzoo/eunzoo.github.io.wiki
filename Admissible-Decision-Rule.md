@@ -20,6 +20,6 @@
 ### 참고서적
 
 - Shao, J. (2013). Mathematical Statistics. Springer.
-Lecture Notes on Decision Theory. Retrieved from http://www.maths.lu.se/fileadmin/maths/forskning_research/Undervisningsmaterial/Inferensteori_MASC02/decision.
-- theory_02.pdf on February 18, 2018 Wellner, Jon. Stat 580 Lecture Notes, Chapter 5: Bayes Method and Elementary Decision Theory.
+- Lecture Notes on Decision Theory. Retrieved from http://www.maths.lu.se/fileadmin/maths/forskning_research/Undervisningsmaterial/Inferensteori_MASC02/decision.theory_02.pdf on February 18, 2018 
+- Wellner, Jon. Stat 580 Lecture Notes, Chapter 5: Bayes Method and Elementary Decision Theory.
 Retrieved from https://www.stat.washington.edu/jaw/COURSES/580s/581/LECTNOTES/ch5.pdf on February 18, 2018
