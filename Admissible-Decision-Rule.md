@@ -10,8 +10,16 @@
 
 선택가능한 결정 규칙에 대해 다음과 같이 정의할 수 있다.
 
-만약 모든 θ 에 대해 R(θ, δ') ≤ R(θ, δ) 를 만족하고, 적어도 하나의 θ 에 대해 R(θ, δ') < R(θ, δ) 를 만족하는 
-δ' 가 존재하지 않는다면, 
+만약 모든 θ 에 대해 R(θ, δ') ≤ R(θ, δ) 를 만족하고, 
+적어도 하나의 θ 에 대해 R(θ, δ') < R(θ, δ) 를 만족하는 
 
-결정 규칙 δ 은 선택가능하다.
+δ' 가 존재하지 않는다면, 결정 규칙 δ 은 선택가능하다.
 
+다르게 표현하자면, 결정 규칙 δ 가 어떠한 결정 규칙 δ' 에 의해서도 종속되지 않는다면, 결정 규칙 δ 은 선택가능하다.
+
+### 참고서적
+
+- Shao, J. (2013). Mathematical Statistics. Springer.
+Lecture Notes on Decision Theory. Retrieved from http://www.maths.lu.se/fileadmin/maths/forskning_research/Undervisningsmaterial/Inferensteori_MASC02/decision.
+- theory_02.pdf on February 18, 2018 Wellner, Jon. Stat 580 Lecture Notes, Chapter 5: Bayes Method and Elementary Decision Theory.
+Retrieved from https://www.stat.washington.edu/jaw/COURSES/580s/581/LECTNOTES/ch5.pdf on February 18, 2018
